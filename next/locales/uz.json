@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "tagline": "To'y bozori",
+    "title": "Orzuingizdagi to'yni yarating",
+    "subtitle": "Markaziy Osiyoning eng yaxshi ko'ylaklari, bezatuvchilari, fotogroflari va gulchilari",
+    "cta_primary": "Katalogni ko'rish",
+    "cta_secondary": "Mashhur kategoriyalar"
+  },
+  "categories": {
+    "title": "Xizmat kategoriyalari",
+    "subtitle": "Mukammal bayramingiz uchun hamma narsa",
+    "dresses": "To'y ko'ylaklari",
+    "photographers": "Fotoraflar",
+    "decor": "Bezatish va dizayn",
+    "florists": "Gulchilar",
+    "catering": "Ovqatlanish xizmati",
+    "transport": "Transport"
+  },
+  "catalog": {
+    "title": "Katalog",
+    "subtitle": "Premium tovar va xizmatlar",
+    "all": "Hammasi",
+    "filter_type": "Turi",
+    "rent": "Ijara",
+    "buy": "Sotib olish",
+    "service": "Xizmat",
+    "from": "dan",
+    "per_day": "/kun",
+    "per_hour": "/soat",
+    "per_person": "/kishi",
+    "reviews": "sharh",
+    "view": "Batafsil"
+  },
+  "product": {
+    "includes": "Narxga nima kiradi",
+    "gallery": "Foto galereyasi",
+    "book": "Bron qilish",
+    "contact": "Aloqa",
+    "back": "Katalogga qaytish",
+    "location": "Joylashuv",
+    "rating": "Reyting",
+    "reviews": "sharh",
+    "type_rent": "Ijara",
+    "type_buy": "Xarid",
+    "type_service": "Xizmat"
+  },
+  "footer": {
+    "tagline": "Biz birga sehrni yaratamiz",
+    "rights": "Barcha huquqlar himoyalangan",
+    "brand": "Marosim"
+  },
+  "error": {
+    "title": "Nimadir noto'g'ri ketdi",
+    "description": "Kutilmagan xato yuz berdi. Sahifani yangilang.",
+    "retry": "Qayta urinib ko'ring"
+  },
+  "not_found": {
+    "title": "Sahifa topilmadi",
+    "description": "Siz qidirayotgan sahifa mavjud emas yoki ko'chirilgan.",
+    "back": "Bosh sahifaga qaytish"
+  },
+  "theme": {
+    "light": "Yorug' mavzu",
+    "dark": "Qoʻng'ir mavzu"
+  }
+}

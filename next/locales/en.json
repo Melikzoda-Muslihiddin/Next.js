@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Wedding Marketplace",
+    "title": "Create the Wedding of Your Dreams",
+    "subtitle": "The finest dresses, decorators, photographers & florists in Central Asia",
+    "cta_primary": "Browse Catalog",
+    "cta_secondary": "Popular Categories"
+  },
+  "categories": {
+    "title": "Service Categories",
+    "subtitle": "Everything for your perfect celebration",
+    "dresses": "Wedding Dresses",
+    "photographers": "Photographers",
+    "decor": "Decor & Design",
+    "florists": "Floristry",
+    "catering": "Catering",
+    "transport": "Transport"
+  },
+  "catalog": {
+    "title": "Catalog",
+    "subtitle": "Premium goods & services",
+    "all": "All",
+    "filter_type": "Type",
+    "rent": "Rent",
+    "buy": "Buy",
+    "service": "Service",
+    "from": "from",
+    "per_day": "/day",
+    "per_hour": "/hour",
+    "per_person": "/person",
+    "reviews": "reviews",
+    "view": "View Details"
+  },
+  "product": {
+    "includes": "What's included",
+    "gallery": "Photo Gallery",
+    "book": "Book Now",
+    "contact": "Contact",
+    "back": "Back to Catalog",
+    "location": "Location",
+    "rating": "Rating",
+    "reviews": "reviews",
+    "type_rent": "Rental",
+    "type_buy": "Purchase",
+    "type_service": "Service"
+  },
+  "footer": {
+    "tagline": "Creating magic together",
+    "rights": "All rights reserved",
+    "brand": "Marosim"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try refreshing the page.",
+    "retry": "Try again"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to Home"
+  },
+  "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme"
+  }
+}
