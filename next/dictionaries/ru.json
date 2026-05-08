@@ -1,0 +1,16 @@
+{
+  "home": {
+    "title": "Добро пожаловать",
+    "subtitle": "Пример мультиязычного приложения на Next.js",
+    "description": "Здесь показано, как работает i18n через динамический роутинг [locale] без сторонних библиотек.",
+    "currentLanguage": "Текущий язык: Русский 🇷🇺"
+  },
+  "languageSwitcher": {
+    "label": "Сменить язык:",
+    "switchTo": "Switch to English"
+  },
+  "navigation": {
+    "home": "Главная",
+    "about": "О нас"
+  }
+}

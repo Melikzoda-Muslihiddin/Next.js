@@ -1,0 +1,16 @@
+{
+  "home": {
+    "title": "Welcome",
+    "subtitle": "A multilingual Next.js application example",
+    "description": "This shows how i18n works via dynamic [locale] routing without third-party libraries.",
+    "currentLanguage": "Current language: English 🇬🇧"
+  },
+  "languageSwitcher": {
+    "label": "Change language:",
+    "switchTo": "Переключить на Русский"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About"
+  }
+}
