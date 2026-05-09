@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect } from 'react'
-
 // In Next.js 16, the retry callback is named `unstable_retry` (not `reset`).
 export default function ErrorPage({
   error,
